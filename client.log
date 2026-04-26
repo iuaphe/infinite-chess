@@ -1,0 +1,13 @@
+
+> infinite-chess@1.0.0 dev:client
+> npm run dev --workspace=client
+
+
+> client@0.0.0 dev
+> vite
+
+
+  VITE v4.5.14  ready in 323 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose

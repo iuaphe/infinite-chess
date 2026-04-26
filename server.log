@@ -1,0 +1,15 @@
+
+> infinite-chess@1.0.0 start
+> npm run start --workspace=server
+
+
+> server@1.0.0 start
+> node dist/index.js
+
+Server listening on port 3000
+User connected: E2IZexapq6BbPplnAAAB
+Custom Room MGETF6 created by E2IZexapq6BbPplnAAAB
+User connected: wYbXjNtulbNyh50rAAAD
+User wYbXjNtulbNyh50rAAAD joined room MGETF6
+User disconnected: wYbXjNtulbNyh50rAAAD
+User disconnected: E2IZexapq6BbPplnAAAB
